@@ -111,42 +111,7 @@ pip install pandas numpy scikit-learn tensorflow matplotlib seaborn jupyter
 5. Execute the data exploration, preprocessing, training and evaluation steps in order.
 6. Record the final model configuration, evaluation results and interpretation in the assignment report.
 
-Example data-loading code:
 
-```python
-import pandas as pd
-
-data = pd.read_csv("BAN6440 M5 mdanderson_cancer_diagnosis.csv")
-
-X = data.drop(columns=["patient_id", "diagnosis"])
-y = data["diagnosis"]
-
-print("Dataset shape:", data.shape)
-print("Feature shape:", X.shape)
-print("Target distribution:")
-print(y.value_counts().sort_index())
-```
-
-This example prepares the predictors and target; it does not train the ANN.
-
-## Suggested Project Structure
-
-```text
-mdanderson-ann-cancer-diagnosis/
-├── data/
-│   └── BAN6440 M5 mdanderson_cancer_diagnosis.csv
-├── notebooks/
-│   └── ann_cancer_diagnosis.ipynb
-├── src/
-│   └── train_ann.py
-├── outputs/
-│   ├── figures/
-│   └── metrics/
-├── README.md
-└── requirements.txt
-```
-
-This is a suggested organisation. Keep only files and folders that are actually part of the submitted project.
 
 ## Limitations, Ethics and Governance
 
@@ -164,3 +129,4 @@ This is a suggested organisation. Keep only files and folders that are actually 
 ## Academic Context
 
 Prepared for the BAN6440 Module 5 assignment: *Implement an Artificial Neural Network (ANN) for Cancer Diagnosis using TensorFlow*, using the scenario of MD Anderson Cancer Institute.
+Kayode Ogunyemi 8th December 2026
